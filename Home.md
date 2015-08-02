@@ -4,5 +4,11 @@ This page is currently used for the discussion of new project ideas. Edit the Wi
 
 ##Project Ideas
 
+* A static blog for Technical Society.
+
+* An online music player for IIITA Intranet.
+
+
 ###Sample Idea
-Edit this to add your idea. 
+ 
+* A blog must be maintained for students of IIITA so that they can keep track of ongoing projects,events.
